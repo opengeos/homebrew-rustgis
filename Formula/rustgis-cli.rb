@@ -2,7 +2,7 @@
 class RustgisCli < Formula
   desc "Command-line tool and MCP server for the RustGIS geographic information system"
   homepage "https://rustgis.app/"
-  version "0.9.0"
+  version "0.10.0"
   license "Apache-2.0"
 
   livecheck do
@@ -13,22 +13,22 @@ class RustgisCli < Formula
   on_macos do
     on_arm do
       url "https://github.com/opengeos/RustGIS/releases/download/v#{version}/rustgis-cli-#{version}-macos-aarch64.tar.gz"
-      sha256 "4aba8c0d6faaac8d2bb76c409548bcfd4e9b536a6afe791358cc9b6f2b159e6c"
+      sha256 "f1c81a6ab4e5bc98d172c22d571ac4b830dd45de92882a4f0451ef4cb6c90294"
     end
     on_intel do
       url "https://github.com/opengeos/RustGIS/releases/download/v#{version}/rustgis-cli-#{version}-macos-x86_64.tar.gz"
-      sha256 "24d5de872bed71314e529fffb77c7db592cb7f22ba96e1d81eca1af56d7d98fd"
+      sha256 "8a748ea73eefe054f6ec7d21a5d4e5afb24874ddddc8b3b943ecc829c83cbb0d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/opengeos/RustGIS/releases/download/v#{version}/RustGIS-#{version}-linux-aarch64.tar.gz"
-      sha256 "f790e435a01ad05ca643cdfe5fe571d82d16e6832f7aa78e017af350c9a80d86"
+      sha256 "6ed4a868c7c2443d27361b0a3258851469c81abb3ef98606c3b92ba90ff16f41"
     end
     on_intel do
       url "https://github.com/opengeos/RustGIS/releases/download/v#{version}/RustGIS-#{version}-linux-x86_64.tar.gz"
-      sha256 "5189dfdb471389a8a97193304e2422e439b1e9b68615fcf3f7948b02800c6364"
+      sha256 "d993540baa602a628590ab75b20650292c3bc56d8ba75dfe3547d2eda452b114"
     end
   end
 
