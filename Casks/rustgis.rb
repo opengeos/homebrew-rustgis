@@ -2,9 +2,9 @@
 cask "rustgis" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.11.0"
-  sha256 arm:   "bc33215888ac11aa030889678a6553030dd1d1ee666a809d8068a658feff7878",
-         intel: "44c8bcd738b0099744d5c1ab6fb7f9830bb55aef1142eb464bce15098922b73e"
+  version "0.12.0"
+  sha256 arm:   "c457f3f75236c543ff71f38e6f98d19eede7e13a7bcdf5f51c4789a742a7a3df",
+         intel: "fae50d396c29d9dd53357d11c2a57cfa029cc954b64a07846a9e7cd0fbdefbfd"
 
   url "https://github.com/opengeos/RustGIS/releases/download/v#{version}/RustGIS-#{version}-macos-#{arch}.dmg"
   name "RustGIS"
